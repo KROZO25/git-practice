@@ -10,4 +10,7 @@ public class OrderService {
     public void trackOrder() {
         System.out.println("Tracking order...");
     }
+public void trackOrder() {
+        System.out.println("Tracking order...");
+    }
 }
